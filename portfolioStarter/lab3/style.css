@@ -1,0 +1,100 @@
+/* ==========================================
+   Portfolio stylesheet — Hanna Desalegn
+   ========================================== */
+
+/* Palette
+   Primary   #1f5fa8  (blue, same as the logo)
+   Dark      #22313f  (text)
+   Accent    hsl(37, 91%, 55%)  (orange)
+   Light     #f4f6f9  (page background)
+   Mid       #5a6b7d  (secondary text)
+*/
+
+/* ---------- Reset ---------- */
+* {
+    box-sizing: border-box;
+}
+
+/* ---------- Base ---------- */
+html {
+    font-size: 16px; /* 1rem = 16px everywhere */
+}
+
+body {
+    margin: 0;
+    background-color: #f4f6f9;
+    color: #22313f;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* ---------- Layout ---------- */
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+header {
+    text-align: center;
+    padding: 2rem 1rem;
+    background-image: url("../images/pattern.png"),
+                      linear-gradient(135deg, #1f5fa8, #0b2d55);
+    color: white;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem 1rem;
+    margin-top: 3rem;
+    background-color: #22313f;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* ---------- Headings ---------- */
+h1, h2, h3 {
+    line-height: 1.2;
+    font-weight: 600;
+}
+
+h1 {
+    color: white;
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+    color: rgb(31, 95, 168);
+    font-size: 1.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+h3 {
+    color: hsl(212, 69%, 39%);
+    font-size: 1.2rem;
+}
+
+/* ---------- Header overrides (white on dark background) ---------- */
+header h1 {
+    color: white;
+}
+
+header .tagline {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+header nav a:link,
+header nav a:visited {
+    color: white;
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+header nav a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: white;
+}
