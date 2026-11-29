@@ -98,3 +98,101 @@ header nav a:hover {
     background-color: rgba(255, 255, 255, 0.15);
     color: white;
 }
+
+header .btn {
+    background-color: hsl(37, 91%, 55%);
+    color: #22313f;
+    background-image: none;
+}
+
+/* ---------- Links ---------- */
+a {
+    color: #1f5fa8;
+    text-decoration: none;
+}
+
+/* Link states — LoVe HAte order */
+a:link    { color: #1f5fa8; }
+a:visited { color: #6a3fa0; }
+a:hover   { color: hsl(37, 91%, 45%); text-decoration: underline; }
+a:active  { color: #b03a2e; }
+
+/* ---------- Link icons ---------- */
+a[href^="https"]::after {
+    content: " ↗";
+}
+
+a[href^="mailto"]::before {
+    content: "✉ ";
+}
+
+a[href^="tel"]::before {
+    content: "📞 ";
+}
+
+a[download]::before {
+    content: "⬇ ";
+}
+
+/* ---------- Typography ---------- */
+mark {
+    background-color: rgba(245, 166, 35, 0.35);
+}
+
+blockquote {
+    font-size: 1.2em;
+    font-style: italic;
+}
+
+code, pre {
+    font-family: 'Courier New', monospace;
+}
+
+h2::before {
+    content: "// ";
+    color: hsl(37, 91%, 55%);
+}
+
+h2 + p {
+    font-size: 1.1rem;
+}
+
+h2 + p::first-line {
+    font-weight: 600;
+}
+
+/* ---------- Components ---------- */
+.tagline {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #5a6b7d;
+    letter-spacing: 1px;
+}
+
+.btn {
+    background-color: #1f5fa8;
+    background-image: linear-gradient(135deg, #1f5fa8, #174a84);
+    color: white;
+    font-family: inherit;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+    padding: 0.6rem 1.2rem;
+    margin: 0.5rem 0.25rem 0 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn:hover {
+    background-color: #174a84;
+    background-image: none;
+}
+
+.btn-secondary {
+    background-color: #5a6b7d;
+    background-image: none;
+}
+
+.btn-secondary:hover {
+    background-color: #445566;
+}
