@@ -196,3 +196,171 @@ h2 + p::first-line {
 .btn-secondary:hover {
     background-color: #445566;
 }
+
+.card {
+    background-color: white;
+    padding: 1rem 1.5rem;
+    margin: 1rem 0;
+    border: 1px solid #d5dde8;
+    border-left: 4px solid hsl(37, 91%, 55%);
+}
+
+.card:hover {
+    background-color: #f8fafc;
+}
+
+/* ---------- Navigation ---------- */
+nav a {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    margin: 0.25rem;
+    border: 2px solid #1f5fa8;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+/* ---------- Logo and photo ---------- */
+#logo,
+header img {
+    display: block;
+    margin: 0 auto 1rem;
+}
+
+header img {
+    border: 4px solid white;
+    border-radius: 50%;
+}
+
+/* ---------- Sections ---------- */
+section,
+aside {
+    margin: 2rem 0;
+    padding: 1.5rem;
+}
+
+aside {
+    border-left: 6px solid hsl(37, 91%, 55%);
+    background-image: radial-gradient(circle at top left, #fff3dc, white 70%);
+}
+
+/* ---------- ID: Contact ---------- */
+#contact {
+    background-image: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.88)),
+                      url("../images/contact-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* ---------- Skill labels ---------- */
+label[for^="lvl"] {
+    display: inline-block;
+    width: 7rem;
+}
+
+/* ---------- Images, video, iframe ---------- */
+.card img,
+video {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+iframe {
+    display: block;
+    max-width: 100%;
+}
+
+/* ---------- Forms ---------- */
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    border: 2px solid #1f5fa8;
+    font-family: inherit;
+    font-size: 1rem;
+    padding: 0.4rem;
+}
+
+abbr[title] {
+    cursor: help;
+    text-decoration: underline dotted;
+}
+
+[class*="btn"] {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+fieldset {
+    margin: 0 0 1rem;
+    padding: 1rem;
+    border: 2px solid #d5dde8;
+}
+
+legend ~ label {
+    font-weight: 600;
+}
+
+/* ---------- Tables ---------- */
+table {
+    border-collapse: collapse;
+    margin: 1rem 0;
+    background-color: white;
+}
+
+th,
+td {
+    border: 1px solid #c5d0de;
+    padding: 0.5rem 0.75rem;
+}
+
+caption {
+    font-weight: 600;
+    padding: 0.5rem;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #eef2f7;
+}
+
+/* ---------- Lists ---------- */
+ul ul {
+    list-style-type: square;
+}
+
+ol li:first-child {
+    font-weight: 600;
+}
+
+/* ---------- Combinator selectors ---------- */
+.card > p {
+    color: #5a6b7d;
+}
+
+/* ---------- Dialog ---------- */
+dialog::backdrop {
+    background-color: rgba(11, 45, 85, 0.6);
+}
+
+/* ---------- Card image hover ---------- */
+.card img {
+    opacity: 0.85;
+}
+
+.card:hover img {
+    opacity: 1;
+}
+
+/* ---------- Footer links ---------- */
+footer a:link,
+footer a:visited {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+footer a:hover {
+    color: hsl(37, 91%, 55%);
+}
